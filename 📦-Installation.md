@@ -2,7 +2,7 @@ Third party libraries:
   - Required: [Libgit2](#libgit2)
   - Optional (if use gpg signing): [GPGme](#gpgme)
 
-## Libgit2
+# Libgit2
 
 <details>
 
@@ -162,7 +162,7 @@ sudo pacman -S gpgme
 
 </details>
 
-## Neovim
+# Neovim
 
 [![LuaRocks](https://img.shields.io/luarocks/v/superbo/fugit2.nvim?logo=lua&color=purple)](https://luarocks.org/modules/SuperBo/fugit2.nvim)
 
