@@ -1,4 +1,8 @@
-[📝 **Fugit2 Introduction**](https://github.com/SuperBo/fugit2.nvim/wiki/Fugit2-Introduction)
+# Introduction
+
+Welcome to the Fugit2.nvim wiki! This is the details document for Fugit2.
+
+Fugit2 is created as an effort to bring [vim-fugitive](https://github.com/tpope/vim-fugitive) functionalities to a popup UI with [Magit](https://magit.vc/) key binding. Unlike other Vim/Neovim git clients, that call external git command, Fugit2 leverages [LuaJIT](https://luajit.org/) and [libgit2](https://libgit2.org/) to process git-related tasks inside Neovim and reduces inter-process-communication latency.
 
 [📦 **Installation**](https://github.com/SuperBo/fugit2.nvim/wiki/%F0%9F%93%A6-Installation)
 
