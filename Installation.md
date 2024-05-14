@@ -3,7 +3,7 @@
 
 Third party libraries:
   - Required: [Libgit2](#libgit2)
-  - Optional (if use gpg signing): [GPGpme](#gpgme)
+  - Optional (if use gpg signing): [GPGme](#gpgme)
 
 ## Libgit2
 
