@@ -1,4 +1,3 @@
-[📝 **Fugit2 Introduction**](https://github.com/SuperBo/fugit2.nvim/wiki/Fugit2-Introduction)
 
 [📦 **Installation**](https://github.com/SuperBo/fugit2.nvim/wiki/%F0%9F%93%A6-Installation)
 
