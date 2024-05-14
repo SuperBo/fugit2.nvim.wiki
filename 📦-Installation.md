@@ -11,7 +11,7 @@ Third party libraries:
 Libgit2 is required for this plugin to work. So you have to install it in your OS before starting with Fugit2.
 For more information, you can refer to this https://libgit2.org/
 
-### Ubuntu 22.04
+## Ubuntu 22.04
 
 ```sh
 sudo apt-get install -y libgit2-1.1
@@ -31,7 +31,7 @@ Set libgit2_path value in config options like this
 }
 ```
 
-### Ubuntu 23.10
+## Ubuntu 23.10
 
 ```sh
 sudo apt-get install -y libgit2-1.5
@@ -51,7 +51,7 @@ Set libgit2_path value in config options like this
 }
 ```
 
-### Ubuntu 24.04
+## Ubuntu 24.04
 
 ```sh
 sudo apt-get install -y libgit2-1.7
@@ -69,13 +69,13 @@ Set libgit2_path value in config options like this
 }
 ```
 
-### Arch Linux
+## Arch Linux
 
 ```sh
 sudo pacman -S libgit2
 ```
 
-### Fedora
+## Fedora
 
 ```sh
 yum install libgit2
@@ -93,7 +93,7 @@ Set libgit2_path value in config options like this, change corresponding version
 }
 ```
 
-### Mac OS
+## Mac OS
 
 ```sh
 brew install libgit2
@@ -123,7 +123,7 @@ Mac Intel
 }
 ```
 
-### Windows
+## Windows
 
 ```powershell
 choco install libgit2
@@ -131,7 +131,7 @@ choco install libgit2
 
 </details>
 
-## GPGme
+# GPGme
 
 <details>
 
@@ -141,20 +141,20 @@ If you do config enabling git gpg signing, you must install [GPGme](https://gnup
 
 In addition, you should config gpg-agent to use a GUI Pinentry, so that it don't disrupt terminal when asking passphrase.
 
-### Mac OS
+## Mac OS
 
 ```sh
 brew install gpgme pinentry-mac
 echo "pinentry-program $(which pinentry-mac)" >> ~/.gnupg/gpg-agent.conf
 ```
 
-### Ubuntu/Debian
+## Ubuntu/Debian
 
 ```sh
 sudo apt-get install libgpgme-dev
 ```
 
-### Arch Linux
+## Arch Linux
 
 ```sh
 sudo pacman -S gpgme
@@ -166,13 +166,13 @@ sudo pacman -S gpgme
 
 [![LuaRocks](https://img.shields.io/luarocks/v/superbo/fugit2.nvim?logo=lua&color=purple)](https://luarocks.org/modules/SuperBo/fugit2.nvim)
 
-### Rocks.nvim
+## Rocks.nvim
 
 ```
 :Rocks install fugit2.nvim
 ```
 
-### Lazy
+## Lazy
 
 If you are using lazy, you can use this config
 
@@ -236,7 +236,7 @@ In case you want to use more stable [diffview.nvim](https://github.com/sindrets/
 
 </details>
 
-### pckr.nvim
+## pckr.nvim
 
 TODO: add later
 
