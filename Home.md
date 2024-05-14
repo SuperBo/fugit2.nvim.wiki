@@ -1,4 +1,4 @@
-# Introduction
+# 📝 Introduction
 
 Welcome to the Fugit2.nvim wiki! This is the details document for Fugit2.
 
