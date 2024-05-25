@@ -49,6 +49,12 @@ echo "pinentry-program $(which pinentry-mac)" >> ~/.gnupg/gpg-agent.conf
 
 ```sh
 sudo apt-get install libgpgme11
+# Use gnome3 for pinentry
+sudo apt-get install pinentry-gnome3
+echo "pinentry-program $(which pinentry-gnome3)" >> ~/.gnupg/gpg-agent.conf
+# Usse Qt for pinentry
+sudo apt-get install pinentry-qt
+echo "pinentry-program $(which pinentry-qt)" >> ~/.gnupg/gpg-agent.conf
 ```
 
 ## Windows
