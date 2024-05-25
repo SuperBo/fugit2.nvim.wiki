@@ -1,6 +1,6 @@
 Third party libraries:
   - Required: [Libgit2](#libgit2)
-  - Optional (if use gpg signing): [GPGme](#gpgme)
+  - Optional (if use gpg signing): [GPGme](https://github.com/SuperBo/fugit2.nvim/wiki/GPG-Singing-and-SSH-Signing)
 
 # Libgit2
 
@@ -127,37 +127,6 @@ Mac Intel
 
 ```powershell
 choco install libgit2
-```
-
-</details>
-
-# GPGme
-
-<details>
-
-<summary>How to install gpgme</summary>
-
-If you do config enabling git gpg signing, you must install [GPGme](https://gnupg.org/software/gpgme/index.html) lib for fugit2 to work.
-
-In addition, you should config gpg-agent to use a GUI Pinentry, so that it don't disrupt terminal when asking passphrase.
-
-## Mac OS
-
-```sh
-brew install gpgme pinentry-mac
-echo "pinentry-program $(which pinentry-mac)" >> ~/.gnupg/gpg-agent.conf
-```
-
-## Ubuntu/Debian
-
-```sh
-sudo apt-get install libgpgme-dev
-```
-
-## Arch Linux
-
-```sh
-sudo pacman -S gpgme
 ```
 
 </details>
