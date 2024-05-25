@@ -1,4 +1,4 @@
-In order to sign commit with git, you have 2 options, using GPG key and SSH key.
+In order to sign commit with git, you have 2 options, using GPG key or SSH key. GPG key requires you have GnuPG setup while SSH Key requires you have OpenSSH setup. Usually, setting up OpenSSH is more convenient.
 
 # 🔑 SSH Key signing
 
