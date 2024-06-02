@@ -2,135 +2,6 @@ Third party libraries:
   - Required: [Libgit2](#libgit2)
   - Optional (if use gpg signing): [GPGme](https://github.com/SuperBo/fugit2.nvim/wiki/GPG-Singing-and-SSH-Signing)
 
-# Libgit2
-
-<details>
-
-<summary>How to install libgit2</summary>
-
-Libgit2 is required for this plugin to work. So you have to install it in your OS before starting with Fugit2.
-For more information, you can refer to this https://libgit2.org/
-
-## Ubuntu 22.04
-
-```sh
-sudo apt-get install -y libgit2-1.1
-# sudo ln -s /usr/lib/x86_64-linux-gnu/libgit2.so.1.1 /usr/local/lib/libgit2.so
-# sudo ldconfig
-```
-
-Set libgit2_path value in config options like this
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.1',
-  },
-  ...
-}
-```
-
-## Ubuntu 23.10
-
-```sh
-sudo apt-get install -y libgit2-1.5
-# sudo ln -s /usr/lib/x86_64-linux-gnu/libgit2.so.1.5 /usr/local/lib/libgit2.so
-# sudo ldconfig
-```
-
-Set libgit2_path value in config options like this
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.5',
-  },
-  ...
-}
-```
-
-## Ubuntu 24.04
-
-```sh
-sudo apt-get install -y libgit2-1.7
-```
-
-Set libgit2_path value in config options like this
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.7',
-  },
-  ...
-}
-```
-
-## Arch Linux
-
-```sh
-sudo pacman -S libgit2
-```
-
-## Fedora
-
-```sh
-yum install libgit2
-```
-
-Set libgit2_path value in config options like this, change corresponding version.
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.7',
-  },
-  ...
-}
-```
-
-## Mac OS
-
-```sh
-brew install libgit2
-```
-
-Set libgit2_path value in config options like this if you have problem loading libgit2 library with default settings.
-
-Mac Arm M1/M2/M3
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = '/opt/homebrew/lib/libgit2.dylib',
-  },
-}
-```
-
-Mac Intel
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = '/usr/local/opt/libgit2/lib/libgit2.dylib',
-  },
-}
-```
-
-## Windows
-
-```powershell
-choco install libgit2
-```
-
-</details>
-
 # Neovim
 
 [![LuaRocks](https://img.shields.io/luarocks/v/superbo/fugit2.nvim?logo=lua&color=purple)](https://luarocks.org/modules/SuperBo/fugit2.nvim)
@@ -229,3 +100,149 @@ local opts = {
   external_diffview = false,
 }
 ```
+
+
+# Libgit2
+
+
+Libgit2 is required for this plugin to work. So you have to install it in your OS before starting with Fugit2.
+For more information, you can refer to this https://libgit2.org/
+
+## Ubuntu 22.04
+
+```sh
+sudo apt-get install -y libgit2-1.1
+# sudo ln -s /usr/lib/x86_64-linux-gnu/libgit2.so.1.1 /usr/local/lib/libgit2.so
+# sudo ldconfig
+```
+
+Set libgit2_path value in config options like this
+
+```lua
+{
+  'SuperBo/fugit2.nvim',
+  opts = {
+    libgit2_path = 'libgit2.so.1.1',
+  },
+  ...
+}
+```
+
+## Ubuntu 23.10
+
+```sh
+sudo apt-get install -y libgit2-1.5
+# sudo ln -s /usr/lib/x86_64-linux-gnu/libgit2.so.1.5 /usr/local/lib/libgit2.so
+# sudo ldconfig
+```
+
+Set libgit2_path value in config options like this
+
+```lua
+{
+  'SuperBo/fugit2.nvim',
+  opts = {
+    libgit2_path = 'libgit2.so.1.5',
+  },
+  ...
+}
+```
+
+## Ubuntu 24.04
+
+```sh
+sudo apt-get install -y libgit2-1.7
+```
+
+Set libgit2_path value in config options like this
+
+```lua
+{
+  'SuperBo/fugit2.nvim',
+  opts = {
+    libgit2_path = 'libgit2.so.1.7',
+  },
+  ...
+}
+```
+
+## Arch Linux
+
+```sh
+sudo pacman -S libgit2
+```
+
+## Fedora
+
+```sh
+yum install libgit2
+```
+
+Set libgit2_path value in config options like this, change corresponding version.
+
+```lua
+{
+  'SuperBo/fugit2.nvim',
+  opts = {
+    libgit2_path = 'libgit2.so.1.7',
+  },
+  ...
+}
+```
+
+## NixOS
+
+```sh
+nix-env -iA nixpkgs.libgit2
+# Find libgit2 library path
+ls /nix/store | grep "*libgit2-20*
+```
+
+Then put that path to your neovim setup like this
+
+```lua
+{
+  'SuperBo/fugit2.nvim',
+  opts = {
+    libgit2_path = '/nix/store/<above path>/lib/libgit2.so',
+  },
+  ...
+}
+```
+
+## Mac OS
+
+```sh
+brew install libgit2
+```
+
+Set libgit2_path value in config options like this if you have problem loading libgit2 library with default settings.
+
+Mac Arm M1/M2/M3
+
+```lua
+{
+  'SuperBo/fugit2.nvim',
+  opts = {
+    libgit2_path = '/opt/homebrew/lib/libgit2.dylib',
+  },
+}
+```
+
+Mac Intel
+
+```lua
+{
+  'SuperBo/fugit2.nvim',
+  opts = {
+    libgit2_path = '/usr/local/opt/libgit2/lib/libgit2.dylib',
+  },
+}
+```
+
+## Windows
+
+```powershell
+choco install libgit2
+```
+
