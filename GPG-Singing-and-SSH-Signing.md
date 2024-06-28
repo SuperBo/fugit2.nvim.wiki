@@ -66,6 +66,7 @@ Download and install [GPG4Win](https://www.gpg4win.org)
 If you install GPGme to a directory that isn't included in system path, you have to configure it manually for Fugit2 to load it. Configure it as following
 
 ```lua
+-- Fugit2 setup table
 {
   gpgme_path = "<path/to/library/dir>"
 }
