@@ -29,7 +29,7 @@ git config --unset gpg.format
 git config user.signingkey "KeyID"
 ```
 
-Install GPGMe guide
+# Install GPGMe guide
 
 ## Arch Linux
 
@@ -60,3 +60,13 @@ echo "pinentry-program $(which pinentry-qt)" >> ~/.gnupg/gpg-agent.conf
 ## Windows
 
 Download and install [GPG4Win](https://www.gpg4win.org)
+
+# Configure GPGme path
+
+If you install GPGme to a directory that isn't included in system path, you have to configure it manually for Fugit2 to load it. Configure it as following
+
+```lua
+{
+  gpgme_path = "<path/to/library/dir>"
+}
+```
