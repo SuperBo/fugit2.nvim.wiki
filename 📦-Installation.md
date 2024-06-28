@@ -1,6 +1,6 @@
 Third party libraries:
-  - Required: [Libgit2](#libgit2)
-  - Optional (if use gpg signing): [GPGme](https://github.com/SuperBo/fugit2.nvim/wiki/GPG-Singing-and-SSH-Signing)
+  - Required: [libgit2](/SuperBo/fugit2.nvim/wiki/Install-libgit2)
+  - Optional (if use gpg signing with gpg key): [GPGme](/SuperBo/fugit2.nvim/wiki/GPG-Singing-and-SSH-Signing)
 
 # Neovim
 
@@ -80,6 +80,8 @@ In case you want to use more stable [diffview.nvim](https://github.com/sindrets/
 
 TODO: add later
 
+# Plugin Setup
+
 Default options dictionary
 
 ```lua
@@ -89,8 +91,13 @@ Default options dictionary
 ---@field min_width integer File view width when expand patch view
 ---@field content_width File view content width
 ---@field height integer|string Main popup height
----@field libgit2_path string? path to libgit2 lib if not set via environments
+---@field libgit2_path string? path to libgit2 lib, default: "libgit2"
+---@field gpgme_path string? path to gpgme lib, default: "gpgme"
 ---@field external_diffview boolean whether to use external diffview.nvim or Fugit2 implementation
+---@field blame_priority integer priority of blame virtual text
+---@field blame_info_width integer width of blame hunk detail popup
+---@field blame_info_height integer height of blame hunk detail popup
+---@field colorscheme string? custom color scheme override
 local opts = {
   width = 100,
   min_width = 50,
@@ -98,151 +105,9 @@ local opts = {
   max_width = "80%",
   height = "60%",
   external_diffview = false,
+  blame_priority = 1,
+  blame_info_height = 10,
+  blame_info_width = 60,
 }
-```
-
-
-# Libgit2
-
-
-Libgit2 is required for this plugin to work. So you have to install it in your OS before starting with Fugit2.
-For more information, you can refer to this https://libgit2.org/
-
-## Ubuntu 22.04
-
-```sh
-sudo apt-get install -y libgit2-1.1
-# sudo ln -s /usr/lib/x86_64-linux-gnu/libgit2.so.1.1 /usr/local/lib/libgit2.so
-# sudo ldconfig
-```
-
-Set libgit2_path value in config options like this
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.1',
-  },
-  ...
-}
-```
-
-## Ubuntu 23.10
-
-```sh
-sudo apt-get install -y libgit2-1.5
-# sudo ln -s /usr/lib/x86_64-linux-gnu/libgit2.so.1.5 /usr/local/lib/libgit2.so
-# sudo ldconfig
-```
-
-Set libgit2_path value in config options like this
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.5',
-  },
-  ...
-}
-```
-
-## Ubuntu 24.04
-
-```sh
-sudo apt-get install -y libgit2-1.7
-```
-
-Set libgit2_path value in config options like this
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.7',
-  },
-  ...
-}
-```
-
-## Arch Linux
-
-```sh
-sudo pacman -S libgit2
-```
-
-## Fedora
-
-```sh
-yum install libgit2
-```
-
-Set libgit2_path value in config options like this, change corresponding version.
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.7',
-  },
-  ...
-}
-```
-
-## NixOS
-
-```sh
-nix-env -iA nixpkgs.libgit2
-# Find libgit2 library path
-ls /nix/store | grep "*libgit2-20*
-```
-
-Then put that path to your neovim setup like this
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = '/nix/store/<above path>/lib/libgit2.so',
-  },
-  ...
-}
-```
-
-## Mac OS
-
-```sh
-brew install libgit2
-```
-
-Set libgit2_path value in config options like this if you have problem loading libgit2 library with default settings.
-
-Mac Arm M1/M2/M3
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = '/opt/homebrew/lib/libgit2.dylib',
-  },
-}
-```
-
-Mac Intel
-
-```lua
-{
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = '/usr/local/opt/libgit2/lib/libgit2.dylib',
-  },
-}
-```
-
-## Windows
-
-```powershell
-choco install libgit2
 ```
 
