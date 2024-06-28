@@ -1,6 +1,6 @@
 [libgit2](https://libgit2.org) is the core of git tasks in Fugit2. In order to use this plugin, you have to install and configure libgit2 first.
 
-See [Plugin setup](/SuperBo/fugit2.nvim/wiki/%F0%9F%93%A6-Installation) for detail plugin setup after done installing libgit2.
+See [plugin setup](/SuperBo/fugit2.nvim/wiki/%F0%9F%93%A6-Installation#plugin-setup) for detail plugin setup after done installing libgit2.
 
 # Ubuntu 22.04
 
