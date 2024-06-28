@@ -6,7 +6,7 @@ Fugit2 is created as an effort to bring [vim-fugitive](https://github.com/tpope/
 
 [📦 **Installation**](https://github.com/SuperBo/fugit2.nvim/wiki/%F0%9F%93%A6-Installation)
 
-[📦 **Install libgit2](https://github.com/SuperBo/fugit2.nvim/wiki/Install-libgit2)
+[📦 **Install libgit2**](https://github.com/SuperBo/fugit2.nvim/wiki/Install-libgit2)
 
 [🔑 **GPG and SSH signing**](https://github.com/SuperBo/fugit2.nvim/wiki/GPG-Singing-and-SSH-Signing)
 
