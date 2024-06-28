@@ -66,7 +66,7 @@ Set libgit2_path value in config options like this
 sudo pacman -S libgit2
 ```
 
-## Fedora
+# Fedora
 
 ```sh
 yum install libgit2
