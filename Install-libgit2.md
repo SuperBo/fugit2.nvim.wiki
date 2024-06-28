@@ -15,10 +15,7 @@ Set libgit2_path value in config options like this
 ```lua
 -- Fugit2 setup table
 {
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.1',
-  },
+  libgit2_path = 'libgit2.so.1.1',
   ...
 }
 ```
@@ -36,10 +33,7 @@ Set libgit2_path value in config options like this
 ```lua
 -- Fugit2 setup table
 {
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.5',
-  },
+  libgit2_path = 'libgit2.so.1.5',
   ...
 }
 ```
@@ -55,10 +49,7 @@ Set libgit2_path value in config options like this
 ```lua
 -- Fugit2 setup table
 {
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.7',
-  },
+  libgit2_path = 'libgit2.so.1.7',
   ...
 }
 ```
@@ -80,10 +71,7 @@ Set libgit2_path value in config options like this, change corresponding version
 ```lua
 -- Fugit2 setup table
 {
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = 'libgit2.so.1.7',
-  },
+  libgit2_path = 'libgit2.so.1.7',
   ...
 }
 ```
@@ -101,10 +89,7 @@ Then put that path to your neovim setup like this
 ```lua
 -- Fugit2 setup table
 {
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = '/nix/store/<above path>/lib/libgit2.so',
-  },
+  libgit2_path = '/nix/store/<above path>/lib/libgit2.so',
   ...
 }
 ```
@@ -122,10 +107,8 @@ Mac Arm M1/M2/M3
 ```lua
 -- Fugit2 setup table
 {
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = '/opt/homebrew/lib/libgit2.dylib',
-  },
+  libgit2_path = '/opt/homebrew/lib/libgit2.dylib',
+  ...
 }
 ```
 
@@ -134,10 +117,8 @@ Mac Intel
 ```lua
 -- Fugit2 setup table
 {
-  'SuperBo/fugit2.nvim',
-  opts = {
-    libgit2_path = '/usr/local/opt/libgit2/lib/libgit2.dylib',
-  },
+  libgit2_path = '/usr/local/opt/libgit2/lib/libgit2.dylib',
+  ...
 }
 ```
 
