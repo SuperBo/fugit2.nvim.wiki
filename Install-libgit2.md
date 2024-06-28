@@ -13,6 +13,7 @@ sudo apt-get install -y libgit2-1.1
 Set libgit2_path value in config options like this
 
 ```lua
+-- Fugit2 setup table
 {
   'SuperBo/fugit2.nvim',
   opts = {
@@ -33,6 +34,7 @@ sudo apt-get install -y libgit2-1.5
 Set libgit2_path value in config options like this
 
 ```lua
+-- Fugit2 setup table
 {
   'SuperBo/fugit2.nvim',
   opts = {
@@ -51,6 +53,7 @@ sudo apt-get install -y libgit2-1.7
 Set libgit2_path value in config options like this
 
 ```lua
+-- Fugit2 setup table
 {
   'SuperBo/fugit2.nvim',
   opts = {
@@ -75,6 +78,7 @@ yum install libgit2
 Set libgit2_path value in config options like this, change corresponding version.
 
 ```lua
+-- Fugit2 setup table
 {
   'SuperBo/fugit2.nvim',
   opts = {
@@ -95,6 +99,7 @@ ls /nix/store | grep "*libgit2-20*
 Then put that path to your neovim setup like this
 
 ```lua
+-- Fugit2 setup table
 {
   'SuperBo/fugit2.nvim',
   opts = {
@@ -115,6 +120,7 @@ Set libgit2_path value in config options like this if you have problem loading l
 Mac Arm M1/M2/M3
 
 ```lua
+-- Fugit2 setup table
 {
   'SuperBo/fugit2.nvim',
   opts = {
@@ -126,6 +132,7 @@ Mac Arm M1/M2/M3
 Mac Intel
 
 ```lua
+-- Fugit2 setup table
 {
   'SuperBo/fugit2.nvim',
   opts = {
