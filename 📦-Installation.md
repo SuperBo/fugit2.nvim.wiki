@@ -8,9 +8,19 @@ Third party libraries:
 
 ## Rocks.nvim
 
+Make sure you have `rocks.nvim >= 2.34.0` and [rocks-config.nvim](https://github.com/nvim-neorocks/rocks-config.nvim) installed.
+
+Edit your `rocks.toml`.
+```toml
+[plugins."fugit2.nvim"]
+version = "0.2.0"
+
+[plugins."fugit2.nvim".config]
+width = 100
+libgit2_path = "libgit2"
 ```
-:Rocks install fugit2.nvim
-```
+
+Then run `:Rocks sync`
 
 ## Lazy
 
@@ -21,7 +31,7 @@ If you are using lazy, you can use this config
 {
   'SuperBo/fugit2.nvim',
   opts = {
-    width = 70,
+    width = 100,
   },
   dependencies = {
     'MunifTanjim/nui.nvim',
