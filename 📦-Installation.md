@@ -8,19 +8,30 @@ Third party libraries:
 
 ## Rocks.nvim
 
-Make sure you have `rocks.nvim >= 2.34.0` and [rocks-config.nvim](https://github.com/nvim-neorocks/rocks-config.nvim) installed.
+Make sure you have `rocks.nvim >= 2.34.0`.
 
-Edit your `rocks.toml`.
+`:Rocks install fugit2.nvim`
+
+The `setup` function must be called before using this plugin, you can achieve in either way
+
+```lua
+-- somewhere in your config after Rocks.nvim setup
+
+require('fugit2').setup({
+  -- options dictionary
+})
+```
+or
 ```toml
-[plugins."fugit2.nvim"]
-version = "0.2.0"
-
+# rocks.toml with rocks-config.nvim installed
 [plugins."fugit2.nvim".config]
 width = 100
 libgit2_path = "libgit2"
 ```
 
-Then run `:Rocks sync`
+If you have error with `GIT2_DIR` or `GIT2_LIB` while installing, please refer to [Install-libgit2](https://github.com/SuperBo/fugit2.nvim/wiki/Install-libgit2).
+
+For config details, please refer to [Plugin-setup](#plugin-setup)
 
 ## Lazy
 
