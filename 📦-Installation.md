@@ -31,7 +31,7 @@ libgit2_path = "libgit2"
 
 If you have error with `GIT2_DIR` or `GIT2_LIB` while installing, please refer to [Install-libgit2](https://github.com/SuperBo/fugit2.nvim/wiki/Install-libgit2).
 
-For config details, please refer to [Plugin-setup](#plugin-setup)
+For config details, please refer to [Plugin-setup](#plugin-setup). This plugin is lazy by default, you don't need rocks-lazy.nvim :D.
 
 ## Lazy
 
