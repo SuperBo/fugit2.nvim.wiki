@@ -19,6 +19,11 @@ Set libgit2_path value in config options like this
   ...
 }
 ```
+```toml
+# rocks.toml
+[plugins."fugit2.nvim".config]
+libgit2_path = "libgit2.so.1.1"
+```
 
 # Ubuntu 23.10
 
@@ -37,6 +42,11 @@ Set libgit2_path value in config options like this
   ...
 }
 ```
+```toml
+# rocks.toml
+[plugins."fugit2.nvim".config]
+libgit2_path = "libgit2.so.1.5"
+```
 
 # Ubuntu 24.04
 
@@ -52,6 +62,11 @@ Set libgit2_path value in config options like this
   libgit2_path = 'libgit2.so.1.7',
   ...
 }
+```
+```toml
+# rocks.toml
+[plugins."fugit2.nvim".config]
+libgit2_path = "libgit2.so.1.7"
 ```
 
 # Arch Linux
@@ -75,6 +90,11 @@ Set libgit2_path value in config options like this, change corresponding version
   ...
 }
 ```
+```toml
+# rocks.toml
+[plugins."fugit2.nvim".config]
+libgit2_path = "libgit2.so.1.7"
+```
 
 # NixOS
 
@@ -92,6 +112,17 @@ Then put that path to your neovim setup like this
   libgit2_path = '/nix/store/<above path>/lib/libgit2.so',
   ...
 }
+```
+```toml
+# rocks.toml
+[plugins."fugit2.nvim"]
+version = "0.2.0"
+install_args = [
+  "GIT2_DIR=/nix/store/<above path>"
+]
+
+[plugins."fugit2.nvim".config]
+libgit2_path = "/nix/store/<above path>/lib/libgit2.so"
 ```
 
 # Mac OS
@@ -111,6 +142,17 @@ Mac Arm M1/M2/M3
   ...
 }
 ```
+```toml
+# rocks.toml
+[plugins."fugit2.nvim"]
+version = "0.2.1"
+install_args = [
+  "GIT2_DIR=/opt/homebrew"
+]
+
+[plugins."fugit2.nvim".config]
+libgit2_path = "/opt/homebrew/lib/libgit2.dylib"
+```
 
 Mac Intel
 
@@ -121,9 +163,39 @@ Mac Intel
   ...
 }
 ```
+```toml
+# rocks.toml
+[plugins."fugit2.nvim"]
+version = "0.2.1"
+install_args = [
+  "GIT2_DIR=/usr/local/opt/libgit2"
+]
+
+[plugins."fugit2.nvim".config]
+libgit2_path = "/usr/local/opt/libgit2/lib/libgit2.dylib"
+```
 
 # Windows
 
 ```powershell
 choco install libgit2
+```
+
+```lua
+-- Fugit2 setup table
+{
+  libgit2_path = '/path/to/libgit2/libgit2.dll',
+  ...
+}
+```
+```toml
+# rocks.toml
+[plugins."fugit2.nvim"]
+version = "0.2.1"
+install_args = [
+  "GIT2_DIR=/path/to/libgit2"
+]
+
+[plugins."fugit2.nvim".config]
+libgit2_path = "/path/to/libgit2.dll"
 ```
