@@ -65,3 +65,9 @@ Keys and usages:
 - `yy`: copy commit id.
 - `yc`: copy commit id to clipboard.
 
+# Git Blame
+
+Keys and usages:
+
+- `q`, `Esc`: exit current GitBlame
+
