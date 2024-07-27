@@ -61,7 +61,8 @@ Hot keys and usages:
 
 Keys and usages:
 
-- `k`, `j`: move up and down.
+- `k`: move cursor up.
+- `j`: move cursor down.
 - `yy`: copy commit id.
 - `yc`: copy commit id to clipboard.
 
