@@ -67,7 +67,10 @@ Keys and usages:
 
 # Git Blame
 
+Use `:Fugit2Blame` to show git blame.
+
 Keys and usages:
 
+- `c`: Toggle commit info at current line.
 - `q`, `Esc`: exit current GitBlame
 
